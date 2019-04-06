@@ -3,5 +3,5 @@
 
 **Devices/Hardware**
 * [Stepper Motor](https://github.com/markomarkusi/Wind-Turbine-Controller/wiki/Stepper-Motor)
-* Boost Converter
+* [Boost Converter](https://github.com/markomarkusi/Wind-Turbine-Controller/wiki/Boost-Converter)
 * LCD
